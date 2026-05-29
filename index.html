@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milestone Project - HTML | Our Solar System</title>
+
+    <meta name="description" content="Explore our solar system through data-driven facts. Learn about planetary mass, diameter, density, and gravity.">
+    <meta name="keywords" content="Solar System, Planetary Data, HTML Milestone, Milestone Project HTML, TS Academy">
+    <meta name="author" content="Okafor Richard Tochukwu">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Explore Our Solar System Through Data">
+    <meta property="og:description" content="A guide to the planets in our solar system using measurable facts and data.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.linkedin.com/posts/rekahdo_30daysoftech-30daysoftech-learningwithts-ugcPost-7442523306240552960-LNXK">
+    <meta property="og:image" content="https://cdn.pixabay.com/photo/2011/12/14/12/23/solar-system-11111_1280.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" href="https://cdn.pixabay.com/photo/2013/07/12/14/29/saturn-148300_1280.png" type="image/png">
+</head>
+<body>
+
+    <div id="container">
+        
+        <!-- 
+            IMPORTANT NOTICE ⚠️
+
+            The instruction given is to try as much as possible to match the 
+            mockup with just HTML and no CSS.
+
+            Therefore, in this Milestone Project - HTML, there is no trace of 
+            CSS styling found anywhere but native HTML element and HTML entities
+            to achieve some level of styling as seen in the mockup.
+
+            Although, deprecated attributes were used which is not recommended for
+            a production work but they are in this project only for the sake of
+            no CSS styling, just HTML
+        -->
+
+        <!-- Basic Section - Header Section -->
+        <header class="container-section header-section">
+
+            <img src="https://cdn.pixabay.com/photo/2013/07/12/14/29/saturn-148300_1280.png" 
+                alt="Our Solar System Logo" width="100px" type="image/png">
+
+        </header>
+
+        <hr>
+
+        <!-- Basic Section - Main Section -->
+        <main class="container-section main-section">
+
+            <!-- Explore Section -->
+            <section class="main-section">
+
+                <br> 
+                
+                <h1>Explore Our Solar System <br>Through Data</h1>
+
+                <p>
+                    Understand the planets not just by name, but by measurable facts. <br>
+                    From size and mass to gravity and density, this page breaks down <br>
+                    the solar system in a clear, data-driven way.
+                </p>
+
+                <br>
+
+                <nav>
+                    &emsp;&emsp;&emsp;
+                    <a href="#table-section">Explore the data</a>
+                    &emsp;&emsp;&emsp;
+                    <a href="#form-section">Contact Us</a>
+                </nav>
+
+                <br>
+                <br>
+            </section>
+
+            <hr>    
+
+            <!-- Video Section -->
+            <section class="main-section">  
+
+                <br>
+
+                <h2>How Planetary Data Helps Us Understand Space</h2>
+
+                <p>
+                    Planetary science goes beyond images. Comparing 
+                    <strong>mass</strong>, <strong>diameter</strong>, 
+                    <strong>gravity</strong>, and <strong>density</strong>,<br> 
+                    we gain insight into how planets form, behave, 
+                    and interact within the solar system.
+                </p>
+
+                <br>
+        
+                <!-- Article is used because it contains content that is not dependant on this webpage -->
+                <article>
+                    <figure>
+
+                        <!-- Instruction: Use your discretion for sizing. I have choose the sizing that works fine with me -->
+                        <video width="800px" height="auto" autoplay muted loop controls>
+                            <source src="https://cdn.pixabay.com/video/2023/10/09/184209-872701502_large.mp4" 
+                                type="video/mp4">   
+
+                            <p>Video not supported by browser</p>
+                        </video>
+                        
+                        <br>
+                        <br>
+                        <figcaption>The Planets In Our Solar System</figcaption>
+                    </figure>
+                </article>
+
+                <br>
+            </section>
+
+            <hr>    
+
+            <!-- Image Section -->
+            <section class="main-section">  
+
+                <br>
+
+                <h2>Visualizing the Differences Between Planets</h2>
+
+                <p>
+                    Each planet in our solar system has unique physical characteristics. 
+                    Visual comparisons help highlight how vastly <br>different terrestrial 
+                    planets are from gas giants and ice giants.
+                </p>
+
+                <br>
+
+                <!-- Article is used because it contains content that is not dependant on the webpage or website -->
+                <article>
+                    <figure>
+                        
+                        <!-- Instruction: Use your discretion for sizing. I have choose the sizing that works fine with me -->
+                        <img src="https://cdn.pixabay.com/photo/2011/12/14/12/23/solar-system-11111_1280.jpg" 
+                            width="800px" height="auto" type="image/jpeg"
+                            alt="An Image of the solar system which contains the sun and the planets around the sun">
+
+                        <br>
+                        <br>
+                        <figcaption>The Solar System With Planets</figcaption>
+                    </figure>
+                </article>
+
+                <br>
+            </section>
+
+            <hr>    
+
+            <!-- Table Section -->
+            <section class="main-section" id="table-section">
+
+                <br>
+
+                <h2>Planetary Facts at a Glance</h2>
+
+                <p>
+                    Below is a comparative table of major planets in our solar system. 
+                    The data highlights key <br>physical properties used by astronomers and 
+                    researchers worldwide.
+                </p>
+
+                <table border="1" cellspacing="0" cellpadding="15px" width="100%">
+
+                    <!-- 
+                      Although, not ideal, but for the sake of placing caption on the left without the use of CSS, 
+                      p element with align="left" attribute is specified. Please note that align="left" doesn't 
+                      seem to work in caption. 
+                    -->
+                    <caption>
+                        <p align="left">Data about the planets of our solar system (Planetary facts taken from Nasa)</p>
+                    </caption>
+                    
+                    <thead>
+                        <tr>
+                            <th scope="colgroup" colspan="2"></th>
+                            <!-- colspan -->
+                            <th scope="col">Name</th>
+                            <th scope="col">Mass (10 24kg)</th>
+                            <th scope="col">Diameter (km)</th>
+                            <th scope="col">Density (kg/m3)</th>
+                            <th scope="col">Gravity (m/s2)</th>
+                        </tr>
+                    </thead>
+                  
+                    <tbody>
+
+                        <!-- To center content, align="center is been used, although deprecated and not recommended" -->
+                        <tr>
+                            <th colspan="2" rowspan="4" scope="rowgroup">Terrestial Planets</th>
+                            <!-- colspan -->
+                            <td align="center">Mercury</td>
+                            <td align="center">0.330</td>
+                            <td align="center">4,878</td>
+                            <td align="center">5427</td>
+                            <td align="center">3.7</td>
+                        </tr>
+
+                        <tr>
+                            <!-- colspan -->
+                            <!-- colspan -->
+                            <td align="center">Venus</td>
+                            <td align="center">0.330</td>
+                            <td align="center">4,878</td>
+                            <td align="center">5427</td>
+                            <td align="center">3.7</td>
+                        </tr>
+
+                        <tr>
+                            <!-- colspan -->
+                            <!-- colspan -->
+                            <td align="center">Earth</td>
+                            <td align="center">0.330</td>
+                            <td align="center">4,878</td>
+                            <td align="center">5427</td>
+                            <td align="center">3.7</td>
+                        </tr>
+
+                        <tr>
+                            <!-- colspan -->
+                            <!-- colspan -->
+                            <td align="center">Mars</td>
+                            <td align="center">0.330</td>
+                            <td align="center">4,878</td>
+                            <td align="center">5427</td>
+                            <td align="center">3.7</td>
+                        </tr>
+
+                        <tr>
+                            <th rowspan="4" scope="rowgroup">Jovian Planets</th>
+                            <th rowspan="2" scope="rowgroup">Gas Giants</th>
+                            <td align="center">Jupiter</td>
+                            <td align="center">0.330</td>
+                            <td align="center">4,878</td>
+                            <td align="center">5427</td>
+                            <td align="center">3.7</td>
+                        </tr>
+
+                        <tr>
+                            <!-- rolspan -->
+                            <!-- rolspan -->
+                            <td align="center">Saturn</td>
+                            <td align="center">0.330</td>
+                            <td align="center">4,878</td>
+                            <td align="center">5427</td>
+                            <td align="center">3.7</td>
+                        </tr>
+
+                        <tr>
+                            <!-- rolspan -->
+                            <th rowspan="2" scope="rowgroup">Ice Giants</th>
+                            <td align="center">Uranus</td>
+                            <td align="center">0.330</td>
+                            <td align="center">4,878</td>
+                            <td align="center">5427</td>
+                            <td align="center">3.7</td>
+                        </tr>
+
+                        <tr>
+                            <!-- rolspan -->
+                            <!-- rolspan -->
+                            <td align="center">Neptune</td>
+                            <td align="center">0.330</td>
+                            <td align="center">4,878</td>
+                            <td align="center">5427</td>
+                            <td align="center">3.7</td>
+                        </tr>
+
+                        <tr>
+                            <th colspan="2" scope="colgroup">Dwarf Planets</th>
+                            <!-- colspan -->
+                            <td align="center">Pluto</td>
+                            <td align="center">0.330</td>
+                            <td align="center">4,878</td>
+                            <td align="center">5427</td>
+                            <td align="center">3.7</td>
+                        </tr>
+
+                    </tbody>
+                </table>
+
+                <br>
+                <br>
+
+            </section>
+
+            <hr>    
+
+            <!-- Form Section -->
+            <section class="main-section" id="form-section">
+
+                <br>
+
+                <h2>Have Questions About Planetary Science?</h2>
+
+                <p>
+                    Interested in learning more about space, astronomy, 
+                    or how planetary data is collected and analyzed? <br>
+                    Reach out and we'll get back to you.
+                </p>
+
+                <br>
+
+                <!-- POST hides form data when been sent to the server -->
+                <form action="post">
+
+                    <div class="form-group" id="name-group">
+                        <label for="name">Full Name*</label><br>
+
+                        <input type="text" name="name" id="name" required minlength="10" maxlength="20" size="50"
+                            placeholder="Full name" aria-placeholder="enter your full name">
+                    </div>
+
+                    <br>
+                    
+                    <div class="form-group" id="email-group">
+                        <label for="email">Email*</label><br>
+
+                        <input type="email" name="email" id="email" required size="50"
+                            placeholder="example@example.com" aria-placeholder="enter your email">
+                    </div>
+
+                    <br>
+
+                    <div class="form-group" id="city-group">
+                        <label for="city">City*</label><br>
+
+                        <!-- size doesn't work well with select -->
+                        <select name="city" id="city" required>
+                            <option value="" disabled selected>Choose a city</option>
+                            <option value="surulere">Surulere</option>
+                            <option value="ikeja">Ikeja</option>
+                            <option value="lekki">Lekki</option>
+                            <option value="mushin">Mushin</option>
+                            <option value="yaba">Yaba</option>
+                            <option value="lagos-island">Lagos Island</option>
+                            <option value="apapa">Apapa</option>
+                            <option value="badagry">Badagry</option>
+                            <option value="ikorodu">Ikorodu</option>
+                            <option value="alimosho">Alimosho</option>
+                        </select>
+                    </div>
+
+                    <br>
+
+                    <div class="form-group" id="phone-group">
+                        <label for="tel">Phone Number*</label><br> 
+
+                        <input type="tel" name="phone" id="tel" pattern="[0-9]{11}" required maxlength="11" size="50"
+                            placeholder="Enter number: 09059405621" aria-placeholder="Please enter a valid phone number">
+                    </div>
+
+                    <br>
+
+                    <div class="form-group" id="message-group">
+                        <label for="message">Message*</label><br>
+
+                        <textarea name="message" id="message" rows="7" cols="48" required maxlength="100"
+                            placeholder="Enter your message" aria-placeholder="Enter your message"></textarea><br>
+
+                        <span>100 characters</span>
+                    </div>
+
+                    <br>
+
+                    <div class="form-group" id="contact-you-group">
+
+                        <!-- Grouping form element where necessary -->
+                        <fieldset>
+                            <legend>How should we contact you?</legend>
+
+                            <span>
+                                <input type="radio" name="contact-you" id="cc-phone" required>
+                                <label for="cc-phone">Phone</label>
+                            </span>
+                            &emsp;&emsp;
+                            <span>
+                                <input type="radio" name="contact-you" id="cc-email" required>
+                                <label for="cc-email">Email</label>
+                            </span>
+                            &emsp;&emsp;
+                            <span>
+                                <input type="radio" name="contact-you" id="cc-both" required>
+                                <label for="cc-both">Both</label>
+                            </span>
+                        </fieldset>
+                    </div>
+
+                    <br>
+
+                    <div class="form-group" id="hear-about-group">
+
+                        <!-- Grouping form element where necessary -->
+                        <fieldset>
+                            <legend>How did you hear about us?</legend>
+                            
+                            <span>
+                                <input type="checkbox" name="hear-about" id="cb-friend" checked>
+                                <label for="cb-friend">Friend</label>
+                            </span>
+                            &emsp;&emsp;
+                            <span>
+                                <input type="checkbox" name="hear-about" id="cb-tsa">
+                                <label for="cb-tsa">TS Academy</label>
+                            </span>
+                            &emsp;&emsp;
+                            <span>
+                                <input type="checkbox" name="hear-about" id="cb-others">
+                                <label for="cb-others">Others</label>
+                            </span>
+                        </fieldset>
+                    </div>
+
+                    <br>
+                    <br>
+
+                    <button type="submit" aria-label="Submit form">
+                        &emsp;&emsp;&emsp;&emsp;
+                        Submit
+                        &emsp;&emsp;&emsp;&emsp;
+                    </button>
+
+                    <br>
+                    <br>
+                    
+                </form>
+
+            </section>
+
+        </main>
+
+        <hr>
+
+        <!-- Basic Section - Footer Section -->
+        <footer class="container-section footer-section">
+
+            <br>
+
+            <h3>About</h3>
+
+            <nav>
+                <ul>
+                    <li><a href="#">Planetary Facts</a></li>
+                    <br>
+                    <li><a href="#">Gallery</a></li>
+                    <br>
+                    <li><a href="#">World Records</a></li>
+                    <br>
+                    <li><a href="#">Guides</a></li>
+                </ul>
+            </nav>
+
+            <br>
+            <hr>
+            <br>
+
+            <span aria-label="Copyright 2026 Okafor Richard Tochukwu">
+                &copy;2026 Okafor Richard Tochukwu.
+            </span>
+            
+            &emsp;&emsp;&emsp;
+
+            <span aria-label="Designed by Amaka">
+                Designed by Amaka
+            </span>
+
+            &emsp;&emsp;&emsp;
+
+            <span aria-label="All rights reserved">
+                All rights reserved
+            </span>
+
+            <br>
+            <br>
+            
+            <nav>
+                <a href="#">Privacy & Policy</a>
+                &emsp;&emsp;&emsp;
+                <a href="#">Terms & Condition</a>
+            </nav>
+            
+            <br>
+            <br>
+
+        </footer>
+
+    </div>
+    
+</body>
+</html>
